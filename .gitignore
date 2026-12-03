@@ -1,4 +1,5 @@
 *target
 /src/bin/day1/dusty_shed.txt
 /src/bin/day2/fulminating_farmland.txt
+/src/bin/day3/foggy_forest.txt
 Cargo.lock
