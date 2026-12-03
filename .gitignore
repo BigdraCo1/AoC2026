@@ -1,0 +1,4 @@
+*target
+/src/bin/day1/dusty_shed.txt
+/src/bin/day2/fulminating_farmland.txt
+Cargo.lock
