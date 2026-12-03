@@ -8,3 +8,7 @@ edition = "2024"
 [[bin]]
 name = "dusty_shed_p1"
 path = "src/bin/day1/dusty_shed_p1.rs"
+
+[[bin]]
+name = "dusty_shed_p2"
+path = "src/bin/day1/dusty_shed_p2.rs"
