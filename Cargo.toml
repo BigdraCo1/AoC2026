@@ -16,3 +16,7 @@ path = "src/bin/day1/dusty_shed_p2.rs"
 [[bin]]
 name = "fulminating_farmland_p1"
 path = "src/bin/day2/fulminating_farmland_p1.rs"
+
+[[bin]]
+name = "fulminating_farmland_p2"
+path = "src/bin/day2/fulminating_farmland_p2.rs"
