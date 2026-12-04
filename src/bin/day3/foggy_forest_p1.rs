@@ -5,7 +5,7 @@ fn check_points(top_left: u8, top_right: u8, bottom_left: u8, bottom_right: u8) 
 }
 
 fn main() {
-    let filename = "./src/bin/day3/foggy_forest.txt";
+    let filename = "./src/bin/day3/foggy_forest_test_2.txt";
     let content = read_to_string(filename).unwrap_or(String::from(""));
     let mut grid: Vec<Vec<u8>> = Vec::new();
     let sz = content.lines().next().unwrap().len();
